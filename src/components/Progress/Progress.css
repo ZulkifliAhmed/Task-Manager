@@ -1,0 +1,81 @@
+ .progress-card {
+  border: var(--card-border);
+  border-radius: var(--card-radius);
+  background: var(--card-background);
+  box-shadow: var(--card-shadow);
+}
+.progress-card {
+  position: relative;
+  overflow: hidden;
+  min-height: 350px;
+  padding: 21px 18px;
+  text-align: center;
+}
+.progress-heading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+.progress-heading i {
+  color: var(--progress-icon);
+  font-size: 19px;
+}
+.progress-heading h2 {
+  font-size: 15px;
+}
+.progress-ring {
+  width: 145px;
+  height: 145px;
+  display: grid;
+  place-items: center;
+  margin: 24px auto 18px;
+  border-radius: var(--circle-radius);
+  background: conic-gradient(var(--primary) 0 33%, var(--progress-ring-track) 33% 100%);
+  transform: rotate(-8deg);
+}
+.progress-ring-inner {
+  width: 119px;
+  height: 119px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--circle-radius);
+  background: var(--white);
+  transform: rotate(8deg);
+}
+.progress-ring-inner strong {
+  color: var(--heading);
+  font-size: 32px;
+  line-height: 1.2;
+}
+.progress-ring-inner span {
+  color: var(--progress-label);
+  font-size: 12px;
+}
+.progress-message {
+  position: relative;
+  z-index: 1;
+  color: var(--deep-text);
+  font-size: 14px;
+  font-style: italic;
+  font-weight: 500;
+  line-height: 1.7;
+}
+.progress-heart {
+  position: relative;
+  z-index: 1;
+  margin-top: 9px;
+  color: var(--progress-heart);
+  font-size: 18px;
+}
+.progress-wave {
+  position: absolute;
+  right: -20px;
+  bottom: -45px;
+  left: -20px;
+  height: 90px;
+  border-radius: 50% 50% 0 0;
+  background: var(--progress-wave);
+}

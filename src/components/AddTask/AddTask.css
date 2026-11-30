@@ -1,0 +1,92 @@
+.add-task-card {
+  border: var(--card-border);
+  border-radius: var(--card-radius);
+  background: var(--card-background);
+  box-shadow: var(--card-shadow);
+}
+.add-task-card {
+  padding: 17px 20px 18px;
+  margin-bottom: 18px;
+}
+.section-heading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+.heading-icon {
+  width: 31px;
+  height: 31px;
+  display: grid;
+  place-items: center;
+  border-radius: var(--circle-radius);
+  color: var(--white);
+  background: var(--primary);
+  font-size: 15px;
+}
+.section-heading h2,
+.tasks-title h2,
+.progress-heading h2 {
+  color: var(--heading);
+  font-size: 16px;
+  font-weight: 700;
+}
+.add-task-form {
+  display: grid;
+  grid-template-columns: minmax(180px, 1fr) 125px 125px 125px;
+  gap: 11px;
+}
+.add-task-form > input,
+.select-wrap,
+.importance-btn,
+.add-btn {
+  min-width: 0;
+  height: 46px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 0 13px;
+  border: 1px solid var(--input-border);
+  border-radius: 12px;
+  background: var(--white);
+}
+.add-task-form > input {
+  justify-content: flex-start;
+  outline: 0;
+  color: var(--heading);
+}
+.add-task-form > input::placeholder {
+  color: var(--input-placeholder);
+}
+.select-wrap {
+  color: var(--select-text);
+}
+.select-wrap select {
+  width: 100%;
+  border: var(--no-border);
+  outline: 0;
+  color: var(--select-text);
+  background: var(--transparent);
+}
+.importance-btn {
+  color: var(--importance-text);
+  font-weight: 600;
+}
+.importance-btn i {
+  color: var(--danger);
+}
+.add-btn {
+  border: var(--no-border);
+  color: var(--white);
+  background: var(--add-button-gradient);
+  font-weight: 600;
+}
+.importance-btn.selected {
+  border-color: var(--task-favorite);
+  color: var(--task-favorite);
+  background: var(--importance-selected-background);
+}
+.add-task-form > input[type="date"] {
+  width: 100%;
+}

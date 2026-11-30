@@ -1,0 +1,460 @@
+/* ---------- Base + Theme Variables ---------- */
+:root {
+  /* Dark theme colors */
+  --dark-hero-start: #202849;
+  --dark-hero-end: #252d50;
+  --dark-heading: #f1f3ff;
+  --dark-text: #aeb7d2;
+  --dark-surface: #1b2340;
+  --dark-page: #11182d;
+  --dark-shadow: 0 5px 18px rgba(0, 0, 0, .18);
+  --dark-primary-light: #2a315b;
+  --dark-input-border: #3a4569;
+  --dark-search-background: #252e4d;
+  --dark-search-text: #c1c9e5;
+  --dark-search-placeholder: #9ba7ca;
+  --dark-card-border: #303a5b;
+  --dark-task-check-border: #8792b9;
+  --dark-heading-soft: #e0e5fa;
+  --dark-about-description: #b5bfdc;
+  --dark-art-circle: #303a67;
+
+  /* Settings and About pages */
+  --muted: var(--text);
+  --primary-light: var(--date-today-background);
+  --settings-color-1: #eceefa;
+  --settings-color-2: #583cf4;
+  --settings-color-3: #6744ef;
+  --settings-color-4: #4c5684;
+  --settings-color-5: #9aa2bf;
+  --settings-color-6: #e7e9f5;
+  --settings-color-7: #fafaff;
+  --settings-color-8: #f3a51c;
+  --settings-color-9: #f2f3ff;
+  --settings-color-10: #dfe4ff;
+  --settings-color-11: #5c62bd;
+  --settings-color-12: #dfe2f0;
+  --settings-color-13: rgba(20, 25, 70, .18);
+  --settings-color-14: #dedff3;
+  --about-color-1: #e9eaff;
+  --about-color-2: #f0f1ff;
+  --about-color-3: #e9edff;
+  --about-color-4: #f2ad2e;
+  --about-color-5: rgba(86, 56, 245, .18);
+  --about-color-6: rgba(255,255,255,.9);
+  --about-color-7: rgba(55, 62, 150, .13);
+  --about-color-8: #eff0fa;
+  --about-color-9: #d9dcf1;
+  --about-color-10: #b7bfdc;
+  --about-color-11: #e8eaf6;
+  --about-color-12: #8e91ed;
+  --about-color-13: #f2b74a;
+  --about-color-14: #a7b5ff;
+  --about-color-15: #f6b63f;
+  --about-color-16: #f39a2c;
+  --about-color-17: rgba(243, 154, 44, .2);
+  --about-color-18: #f0f0ff;
+  --about-color-19: rgba(42, 48, 110, .1);
+  --about-color-20: #f0f5ff;
+  --about-color-21: #397cf4;
+  --about-color-22: #f5efff;
+  --about-color-23: #edfbf5;
+  --about-color-24: #fff6e9;
+  --about-color-25: #cdd1ed;
+  --about-color-26: #c4c8e8;
+  --about-color-27: #292d68;
+  --about-color-28: #5142c9;
+  --about-color-29: #4f43d5;
+  --about-color-30: #d8d9ff;
+  --about-color-31: rgba(255,255,255,.25);
+  --about-color-32: #9299b8;
+  --about-color-33: #ef6b91;
+
+  /* Main theme */
+  --primary: #5638f5;
+  --heading: #20234f;
+  --text: #64709d;
+  --surface: #ffffff;
+  --page: #f5f6ff;
+  --shadow: 0 5px 18px rgba(42, 48, 110, 0.07);
+
+  /* Shared repeated styles */
+  --white: #fff;
+  --transparent: transparent;
+  --no-border: 0;
+  --circle-radius: 50%;
+  --card-border: 1px solid #eceefa;
+  --card-radius: 17px;
+  --card-background: var(--surface);
+  --card-shadow: var(--shadow);
+
+  /* Add task */
+  --input-border: #e1e4f3;
+  --input-placeholder: #828bb1;
+  --select-text: #53618f;
+  --importance-text: #34395f;
+  --danger: #ef5350;
+  --add-button-gradient: linear-gradient(100deg, #583cf4, #6744ef);
+
+  /* Header */
+  --search-text: #6874a8;
+  --search-background: #eceeff;
+  --search-placeholder: #7883b1;
+  --icon-color: #6873aa;
+
+  /* Progress */
+  --progress-icon: #f6ae27;
+  --progress-ring-track: #e3e6f5;
+  --progress-label: #68739f;
+  --deep-text: #25294f;
+  --progress-heart: #6845f5;
+  --progress-wave: linear-gradient(120deg, #e5e2ff, #d5d4ff);
+
+  /* Sidebar */
+  --sidebar-background: linear-gradient(160deg, #242953 0%, #20244f 100%);
+  --brand-icon-background: linear-gradient(135deg, #4778ff, #5144ef);
+  --brand-icon-shadow: 0 8px 20px rgba(54, 84, 240, 0.25);
+  --sidebar-muted: #c8ccef;
+  --nav-text: #e0e3ff;
+  --nav-hover-background: rgba(255, 255, 255, 0.09);
+  --nav-active-background: linear-gradient(100deg, #3d66f5, #4145df);
+  --nav-count-background: rgba(255, 255, 255, 0.14);
+  --sidebar-divider: rgba(220, 224, 255, 0.22);
+  --promo-border: 1px solid rgba(255, 255, 255, 0.08);
+  --promo-background: linear-gradient(145deg, #303a80, #30336f);
+  --rocket-icon: #ffbd45;
+  --promo-text: #d1d5ff;
+  --promo-link-background: linear-gradient(100deg, #5266ff, #6546f3);
+  --profile-border: 1px solid rgba(220, 224, 255, 0.17);
+  --avatar-text: #5267e9;
+  --avatar-background: #dfe6ff;
+  --online-dot: #34d399;
+  --logout-text: #e8eaff;
+
+  /* Stats */
+  --eyebrow: #777fe0;
+  --stat-label: #59658f;
+  --stat-blue-background: #e3edff;
+  --stat-blue-icon: #2875f5;
+  --stat-green-background: #ddf7ee;
+  --stat-green-icon: #12b981;
+  --stat-orange-background: #fff0df;
+  --stat-orange-icon: #fb941c;
+  --stat-purple-background: #eee5ff;
+  --stat-purple-icon: #8752f4;
+  --welcome-art: #4f56d9;
+  --art-circle: #ececff;
+  --clipboard-shadow: drop-shadow(0 10px 5px rgba(67, 73, 180, 0.12));
+  --clock-border: #5a64e8;
+  --clock-background: #f8f8ff;
+  --art-check: #2e7bf4;
+  --art-spark: #a7aafa;
+
+  /* Task list */
+  --tasks-header-border: #edf0f8;
+  --tasks-icon: #737db5;
+  --tasks-count: #7580ad;
+  --filter-background: #f5f6fc;
+  --filter-text: #66719d;
+  --task-row-border: #f0f1f8;
+  --task-check-border: #8b96c2;
+  --task-completed: #8a92b3;
+  --date-today-text: #5145db;
+  --date-today-background: #eeedff;
+  --date-completed-text: #0b9c70;
+  --date-completed-background: #def8ef;
+  --date-tomorrow-text: #2875e9;
+  --date-tomorrow-background: #e9f2ff;
+  --task-action: #7b86b7;
+  --task-favorite: #f0a21b;
+  --task-delete: #8993b9;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-width: 320px;
+  background: var(--page);
+  color: var(--heading);
+  font-family: "Poppins", sans-serif;
+  font-size: 14px;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 1150px) {
+  .sidebar {
+    width: 230px;
+  }
+  .welcome-copy {
+    width: 100%;
+  }
+  .welcome-art {
+    opacity: 0.16;
+  }
+  .stats-grid {
+    grid-template-columns: repeat(4, minmax(105px, 1fr));
+  }
+  .content-grid {
+    grid-template-columns: minmax(0, 1fr) 220px;
+  }
+  .add-task-form {
+    grid-template-columns: minmax(150px, 1fr) 115px 115px 115px;
+  }
+}
+
+@media (max-width: 900px) {
+  .sidebar {
+    width: 76px;
+    padding: 22px 10px;
+    align-items: center;
+  }
+  .brand {
+    padding: 0;
+  }
+  .brand-icon {
+    width: 48px;
+    height: 48px;
+  }
+  .brand-text,
+  .nav-link span,
+  .sidebar-promo,
+  .profile-info,
+  .logout-btn {
+    display: none;
+  }
+  .sidebar-nav {
+    width: 100%;
+    margin-top: 45px;
+  }
+  .nav-link {
+    justify-content: center;
+    padding: 0;
+  }
+  .nav-link > i {
+    font-size: 18px;
+  }
+  .nav-divider {
+    margin: 10px 0;
+  }
+  .profile {
+    justify-content: center;
+    width: 100%;
+    padding-top: 15px;
+  }
+  .profile-avatar {
+    width: 40px;
+    height: 40px;
+  }
+  .content-grid {
+    grid-template-columns: 1fr;
+  }
+  .progress-card {
+    min-height: 300px;
+  }
+  .progress-ring {
+    margin-top: 18px;
+  }
+}
+
+@media (max-width: 650px) {
+  .topbar {
+    margin-bottom: 23px;
+  }
+  .search-box {
+    width: 100%;
+    height: 43px;
+  }
+  .topbar-actions {
+    gap: 8px;
+  }
+  .topbar-actions .icon-btn,
+  .theme-switch,
+  .moon-btn {
+    display: none;
+  }
+  .welcome-section {
+    min-height: auto;
+  }
+  .welcome-section h1 {
+    font-size: 22px;
+  }
+  .welcome-subtitle {
+    font-size: 12px;
+  }
+  .welcome-art {
+    display: none;
+  }
+  .stats-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 9px;
+    margin: 18px 0;
+  }
+  .stat-card {
+    min-height: 76px;
+    padding: 11px;
+  }
+  .stat-card strong {
+    font-size: 20px;
+  }
+  .stat-card small {
+    font-size: 10px;
+  }
+  .add-task-card {
+    padding: 15px 13px;
+  }
+  .add-task-form {
+    grid-template-columns: 1fr 1fr;
+  }
+  .add-task-form > input {
+    grid-column: 1 / -1;
+  }
+  .tasks-card {
+    padding: 15px 12px 8px;
+  }
+  .tasks-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+  .task-filters {
+    width: 100%;
+    justify-content: space-between;
+  }
+  .filter-btn {
+    padding: 7px 9px;
+  }
+  .task-row {
+    grid-template-columns: 22px minmax(70px, 1fr) 25px 25px;
+    gap: 7px;
+    min-height: 54px;
+  }
+  .task-name {
+    font-size: 11px;
+  }
+  .task-date {
+    display: none;
+  }
+  .task-action-placeholder,
+  .task-action.favorite {
+    display: none;
+  }
+  .task-action {
+    font-size: 14px;
+  }
+  .progress-card {
+    min-height: 290px;
+  }
+}
+/* ---------- Dark Theme ---------- */
+body.dark-theme {
+  --heading: var(--dark-heading);
+  --text: var(--dark-text);
+  --surface: var(--dark-surface);
+  --page: var(--dark-page);
+  --shadow: var(--dark-shadow);
+  --card-border: 1px solid var(--dark-card-border);
+  --card-background: var(--dark-surface);
+  --card-shadow: var(--dark-shadow);
+  --primary-light: var(--dark-primary-light);
+  --input-border: var(--dark-input-border);
+  --search-background: var(--dark-search-background);
+  --search-text: var(--dark-search-text);
+  --search-placeholder: var(--dark-search-placeholder);
+  --tasks-header-border: var(--dark-card-border);
+  --task-row-border: var(--dark-card-border);
+  --filter-background: #252e4d;
+  --filter-text: #c1c9e5;
+  --deep-text: var(--dark-heading-soft);
+  --progress-ring-track: #303a5b;
+  --progress-label: #aeb7d2;
+  --importance-text: #e0e5fa;
+  --importance-selected-background: #332b4b;
+  --input-placeholder: #9ba7ca;
+  --select-text: #c1c9e5;
+  --stat-label: #c1c9e5;
+  --date-today-background: #30365f;
+  --date-today-text: #c2c8ff;
+  --date-completed-background: #1d493f;
+  --date-completed-text: #8de2c6;
+  --date-tomorrow-background: #263f65;
+  --date-tomorrow-text: #a9ceff;
+}
+
+body.dark-theme .search-box,
+body.dark-theme .form-field input,
+body.dark-theme .option-row select,
+body.dark-theme .theme-option,
+body.dark-theme .outline-btn,
+body.dark-theme .add-task-form > input,
+body.dark-theme .select-wrap,
+body.dark-theme .importance-btn {
+  color: var(--heading);
+  background: #252e4d;
+  border-color: var(--dark-input-border);
+}
+
+body.dark-theme .theme-option.selected {
+  background: #2a315b;
+}
+
+body.dark-theme .option-copy strong,
+body.dark-theme .form-field label,
+body.dark-theme .task-name {
+  color: var(--heading);
+}
+
+body.dark-theme .about-hero {
+  border-color: var(--dark-card-border);
+  background: linear-gradient(110deg, var(--dark-hero-start), var(--dark-hero-end));
+}
+
+body.dark-theme .about-hero-description {
+  color: var(--dark-about-description);
+}
+
+body.dark-theme .hero-art-circle {
+  background: var(--dark-art-circle);
+}
+
+body.dark-theme .hero-art-card,
+body.dark-theme .progress-ring-inner {
+  background: var(--dark-surface);
+}
+
+body.dark-theme .feature-blue,
+body.dark-theme .feature-purple,
+body.dark-theme .feature-green,
+body.dark-theme .feature-orange {
+  background: var(--dark-surface);
+}
+
+body.dark-theme .feature-card,
+body.dark-theme .settings-menu,
+body.dark-theme .settings-card,
+body.dark-theme .about-story-card,
+body.dark-theme .about-how {
+  border-color: var(--dark-card-border);
+}
+
+body.dark-theme .theme-preview.light-preview,
+body.dark-theme .theme-preview.system-preview {
+  background-color: #303a67;
+}

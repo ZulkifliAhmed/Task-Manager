@@ -1,0 +1,17 @@
+ .app-layout {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  min-height: 100vh;
+}
+ .app-layout .content{
+    padding: 25px;
+ }
+@media (max-width: 650px) {
+  .app-layout .content {
+    min-width: 0;
+    padding: 18px 13px;
+  }
+}
+.app-layout .content {
+  min-width: 0;
+}

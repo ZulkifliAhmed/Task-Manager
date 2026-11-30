@@ -1,0 +1,154 @@
+ .tasks-card {
+  border: var(--card-border);
+  border-radius: var(--card-radius);
+  background: var(--card-background);
+  box-shadow: var(--card-shadow);
+}
+.tasks-card {
+  min-width: 0;
+  padding: 20px 19px 10px;
+}
+.tasks-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding-bottom: 15px;
+  border-bottom: 1px solid var(--tasks-header-border);
+}
+.tasks-title {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  white-space: nowrap;
+}
+.tasks-title > i {
+  color: var(--tasks-icon);
+  font-size: 19px;
+}
+.tasks-title h2 span {
+  color: var(--tasks-count);
+  font-weight: 500;
+}
+.task-filters {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  padding: 3px;
+  border-radius: 30px;
+  background: var(--filter-background);
+}
+.filter-btn {
+  padding: 7px 12px;
+  border: var(--no-border);
+  border-radius: 22px;
+  color: var(--filter-text);
+  background: var(--transparent);
+  font-size: 11px;
+}
+.filter-btn.active {
+  color: var(--white);
+  background: var(--primary);
+}
+.task-row {
+  min-height: 48px;
+  display: grid;
+  grid-template-columns: 25px minmax(100px, 1fr) 105px 25px 25px 25px;
+  align-items: center;
+  gap: 10px;
+  border-bottom: 1px solid var(--task-row-border);
+}
+.task-row:last-child {
+  border-bottom: var(--no-border);
+}
+.task-check {
+  position: relative;
+  width: 20px;
+  height: 20px;
+  display: block;
+  cursor: pointer;
+}
+.task-check input {
+  position: absolute;
+  opacity: 0;
+}
+.task-check span {
+  position: absolute;
+  inset: 0;
+  border: 2px solid var(--task-check-border);
+  border-radius: 6px;
+  background: var(--white);
+}
+.task-check input:checked + span {
+  border-color: var(--primary);
+  background: var(--primary);
+}
+.task-check input:checked + span::after {
+  content: "";
+  position: absolute;
+  left: 5px;
+  top: 1px;
+  width: 5px;
+  height: 10px;
+  border: solid var(--white);
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+}
+.task-name {
+  overflow: hidden;
+  color: var(--deep-text);
+  font-size: 12px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.completed .task-name {
+  color: var(--task-completed);
+  text-decoration: line-through;
+}
+.task-date {
+  width: fit-content;
+  padding: 5px 9px;
+  border-radius: 20px;
+  font-size: 10px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+.task-date i {
+  margin-right: 4px;
+}
+.date-today {
+  color: var(--date-today-text);
+  background: var(--date-today-background);
+}
+.date-completed {
+  color: var(--date-completed-text);
+  background: var(--date-completed-background);
+}
+.date-tomorrow {
+  color: var(--date-tomorrow-text);
+  background: var(--date-tomorrow-background);
+}
+.task-action {
+  border: var(--no-border);
+  color: var(--task-action);
+  background: var(--transparent);
+  font-size: 15px;
+}
+.task-action.favorite {
+  color: var(--task-favorite);
+}
+.task-action.delete {
+  color: var(--task-delete);
+}
+.task-action-placeholder {
+  width: 25px;
+}
+.empty-tasks {
+  padding: 25px 10px;
+  color: var(--text);
+  text-align: center;
+  font-size: 12px;
+}
+.task-action.is-important {
+  color: var(--task-favorite);
+}
